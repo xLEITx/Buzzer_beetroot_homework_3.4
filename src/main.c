@@ -53,54 +53,338 @@ void app_main(void) {
     buzzer_init();
 
     while (1) {
-        // Звук 1000 Гц на максимальній гучності (50% duty)
+        // --- 1. Never gonna give you up ---
+        // Ne- (A4)
+        buzzer_play_tone(NOTE_A4, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+
+        // -ver (B4)
+        buzzer_play_tone(NOTE_B4, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+
+        // gon- (D5)
         buzzer_play_tone(NOTE_D5, LEDC_DUTY_50);
-        vTaskDelay(pdMS_TO_TICKS(400));
+        vTaskDelay(pdMS_TO_TICKS(110));
         buzzer_play_tone(0, LEDC_DUTY_50);
-        vTaskDelay(pdMS_TO_TICKS(100));
+        vTaskDelay(pdMS_TO_TICKS(20));
 
+        // -na (B4)
+        buzzer_play_tone(NOTE_B4, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+
+        // give (F#5)
+        buzzer_play_tone(NOTE_FS5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(320));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(50));
+
+        // you (F#5)
+        buzzer_play_tone(NOTE_FS5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(320));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(50));
+
+        // up (E5)
         buzzer_play_tone(NOTE_E5, LEDC_DUTY_50);
-        vTaskDelay(pdMS_TO_TICKS(400));
+        vTaskDelay(pdMS_TO_TICKS(550));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(120));
+
+        // --- 2. Never gonna let you down ---
+        // Ne- (A4)
+        buzzer_play_tone(NOTE_A4, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+
+        // -ver (B4)
+        buzzer_play_tone(NOTE_B4, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+
+        // gon- (D5)
+        buzzer_play_tone(NOTE_D5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+
+        // -na (B4)
+        buzzer_play_tone(NOTE_B4, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+
+        // let (E5)
+        buzzer_play_tone(NOTE_E5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(320));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(50));
+
+        // you (E5)
+        buzzer_play_tone(NOTE_E5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(320));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(50));
+
+        // down (D5)
+        buzzer_play_tone(NOTE_D5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(320));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(40));
+
+        // (перехід C#5 -> B4)
+        buzzer_play_tone(NOTE_CS5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+
+        buzzer_play_tone(NOTE_B4, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(220));
         buzzer_play_tone(0, LEDC_DUTY_50);
         vTaskDelay(pdMS_TO_TICKS(100));
 
-        buzzer_play_tone(NOTE_G5, LEDC_DUTY_50);
-        vTaskDelay(pdMS_TO_TICKS(200));
+        // --- 3. Never gonna run around and desert you ---
+        // Ne- (A4)
+        buzzer_play_tone(NOTE_A4, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+
+        // -ver (B4)
+        buzzer_play_tone(NOTE_B4, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+
+        // gon- (D5)
+        buzzer_play_tone(NOTE_D5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+
+        // -na (B4)
+        buzzer_play_tone(NOTE_B4, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+
+        // run (D5)
+        buzzer_play_tone(NOTE_D5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(420));
         buzzer_play_tone(0, LEDC_DUTY_50);
         vTaskDelay(pdMS_TO_TICKS(50));
 
-        buzzer_play_tone(NOTE_G5, LEDC_DUTY_50);
-        vTaskDelay(pdMS_TO_TICKS(200));
+        // a- (E5)
+        buzzer_play_tone(NOTE_E5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(220));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(30));
+
+        // -round (C#5)
+        buzzer_play_tone(NOTE_CS5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(320));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(40));
+
+        // and (B4)
+        buzzer_play_tone(NOTE_B4, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+
+        // de- (A4)
+        buzzer_play_tone(NOTE_A4, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(220));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(40));
+
+        // -sert (A4)
+        buzzer_play_tone(NOTE_A4, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(220));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(40));
+
+        // you (E5)
+        buzzer_play_tone(NOTE_E5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(420));
         buzzer_play_tone(0, LEDC_DUTY_50);
         vTaskDelay(pdMS_TO_TICKS(50));
 
-        buzzer_play_tone(NOTE_G5, LEDC_DUTY_50);
-        vTaskDelay(pdMS_TO_TICKS(200));
+        // (D5)
+        buzzer_play_tone(NOTE_D5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(550));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(150));
+
+        // --- 4. Never gonna make you cry ---
+        // Ne- (A4)
+        buzzer_play_tone(NOTE_A4, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+
+        // -ver (B4)
+        buzzer_play_tone(NOTE_B4, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+
+        // gon- (D5)
+        buzzer_play_tone(NOTE_D5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+
+        // -na (B4)
+        buzzer_play_tone(NOTE_B4, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+
+        // make (F#5)
+        buzzer_play_tone(NOTE_FS5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(320));
         buzzer_play_tone(0, LEDC_DUTY_50);
         vTaskDelay(pdMS_TO_TICKS(50));
 
-        buzzer_play_tone(NOTE_G5, LEDC_DUTY_50);
+        // you (F#5)
+        buzzer_play_tone(NOTE_FS5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(320));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(50));
+
+        // cry (E5)
+        buzzer_play_tone(NOTE_E5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(550));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(120));
+
+        // --- 5. Never gonna say goodbye ---
+        // Ne- (A4)
+        buzzer_play_tone(NOTE_A4, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+
+        // -ver (B4)
+        buzzer_play_tone(NOTE_B4, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+
+        // gon- (D5)
+        buzzer_play_tone(NOTE_D5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+
+        // -na (B4)
+        buzzer_play_tone(NOTE_B4, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+
+        // say (A5)
+        buzzer_play_tone(NOTE_A5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(420));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(50));
+
+        // good- (C#5)
+        buzzer_play_tone(NOTE_CS5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(220));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(30));
+
+        // -bye (D5)
+        buzzer_play_tone(NOTE_D5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(320));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(40));
+
+        // (перехід C#5 -> B4)
+        buzzer_play_tone(NOTE_CS5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+
+        buzzer_play_tone(NOTE_B4, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(220));
+        buzzer_play_tone(0, LEDC_DUTY_50);
         vTaskDelay(pdMS_TO_TICKS(100));
-        buzzer_play_tone(0, LEDC_DUTY_50);
-        vTaskDelay(pdMS_TO_TICKS(25));
 
-        buzzer_play_tone(NOTE_G5, LEDC_DUTY_50);
+        // --- 6. Never gonna tell a lie and hurt you ---
+        // Ne- (A4)
+        buzzer_play_tone(NOTE_A4, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+
+        // -ver (B4)
+        buzzer_play_tone(NOTE_B4, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+
+        // gon- (D5)
+        buzzer_play_tone(NOTE_D5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+
+        // -na (B4)
+        buzzer_play_tone(NOTE_B4, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+
+        // tell (D5)
+        buzzer_play_tone(NOTE_D5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(420));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(50));
+
+        // a (E5)
+        buzzer_play_tone(NOTE_E5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(220));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(30));
+
+        // lie (C#5)
+        buzzer_play_tone(NOTE_CS5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(320));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(40));
+        // and (B4)
+        buzzer_play_tone(NOTE_B4, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(110));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(20));
+        // hurt (A4)
+        buzzer_play_tone(NOTE_A4, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(320));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(40));
+        // you (E5)
+        buzzer_play_tone(NOTE_E5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(420));
+        buzzer_play_tone(0, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(50));
+        // (D5)
+        buzzer_play_tone(NOTE_D5, LEDC_DUTY_50);
+        vTaskDelay(pdMS_TO_TICKS(600));
+        buzzer_play_tone(0, LEDC_DUTY_50);
         vTaskDelay(pdMS_TO_TICKS(200));
-        buzzer_play_tone(0, LEDC_DUTY_50);
-        vTaskDelay(pdMS_TO_TICKS(50));
 
-        buzzer_play_tone(NOTE_G5, LEDC_DUTY_50);
-        vTaskDelay(pdMS_TO_TICKS(100));
-        buzzer_play_tone(0, LEDC_DUTY_50);
-        vTaskDelay(pdMS_TO_TICKS(25));
 
-        buzzer_play_tone(NOTE_G5, LEDC_DUTY_50);
-        vTaskDelay(pdMS_TO_TICKS(200));
-        buzzer_play_tone(0, LEDC_DUTY_50);
-        vTaskDelay(pdMS_TO_TICKS(50));
 
-        buzzer_play_tone(0, LEDC_DUTY_50);
-        vTaskDelay(pdMS_TO_TICKS(50));
 
 
 
